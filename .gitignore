@@ -1,0 +1,28 @@
+# Python
+ragvenv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Testing
+.pytest_cache/
+
+# Data
+data/raw/
+data/processed/
+
+# Generated results
+evaluation/results/
+load_testing/results/
+
+# Qdrant
+qdrant_storage/
+
+# Logs
+*.log
