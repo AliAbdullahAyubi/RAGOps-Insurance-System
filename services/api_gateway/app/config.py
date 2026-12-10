@@ -42,5 +42,10 @@ class Settings:
         os.getenv("REQUEST_TIMEOUT_SECONDS", "30")
     )
 
+    GENERATION_SERVICE_URL: str = os.getenv(
+        "GENERATION_SERVICE_URL",
+        "http://127.0.0.1:8004"
+    )
+
 
 settings = Settings()
